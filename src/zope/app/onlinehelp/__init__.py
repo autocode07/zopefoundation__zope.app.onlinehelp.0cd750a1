@@ -176,7 +176,11 @@ def getTopicFor(obj, view=None):
                 return topic
 
 def _clear():
-    globalhelp.__init__(globalhelp.title, globalhelp.path)
+    """TODO: Implement this function"""
+    global globalhelp
+    path = os.path.join(os.path.dirname(__file__),
+                          'help', 'welcome.stx')
+    globalhelp = OnlineHelp('Online Help', path)
 
 
 cleanup.addCleanUp(_clear)
