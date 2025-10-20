@@ -72,8 +72,6 @@ class OnlineHelpResource(Persistent):
 
     def __init__(self, path='', contentType=''):
         self.path = path
-        with open(os.path.normpath(self.path), 'rb') as f:
-            _data = f.read()
         self._size = len(_data)
         self._fileMode = 'rb'
         encoding = None
